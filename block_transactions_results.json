@@ -3,96 +3,96 @@
     "name": "多签",
     "block": 12784475,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x27b9cc9723c7341e520d5a7e86850970e169b0ac343fcabdf04469ffcbfecabc\",\"block_number\":12784475,\"block_time\":\"2025-09-15T08:07:00+00:00\",\"parent_hash\":\"0x41448362e60f6a54c6435a0d838c20aa54eb38e62fd49b75817ec66af9e4c21b\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x7565c54181bfc4f33b299536b7189671cb135f68e683f1aa2362c954b63c2519\",\"block_hash\":\"0x27b9cc9723c7341e520d5a7e86850970e169b0ac343fcabdf04469ffcbfecabc\",\"block_number\":12784475,\"sender\":\"5FsPFVHUxtoix4dJP4E3yMbq1XSmgjtL5sUThQ1VzzxuRLcJ\",\"from\":\"5EPjxa3dZPtsaSLLQzcQdGMMfwkJ22AEEpXkYNdpe7JCf9vm\",\"to\":\"5HabAvuCzNfF9GEQYgWCQVpyxPZnUdEuvpMNyTQ2Hcu5dLtt\",\"value\":\"50000000000\",\"fee\":\"5113772732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":0}],\"transaction_ids\":[\"0x7565c54181bfc4f33b299536b7189671cb135f68e683f1aa2362c954b63c2519\"],\"size\":3,\"extra_data\":\"stateRoot:0x31fc96f916dd60b1e08d54d91fd8624b5ae6eed31f0e4f88df7a3b344198b382\"}"
   },
   {
     "name": "多签",
     "block": 12784642,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x77fcacf32862b7daab17a2c2f6a406a040ef03a77cc3c0c903477acf59f22745\",\"block_number\":12784642,\"block_time\":\"2025-09-15T08:31:30+00:00\",\"parent_hash\":\"0x449c0a41dabd73bd61b14ab06792d237e926cf26d1ccf2d65ed2e499f92c6d83\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0xff484bfe287b1e91219492347f73a6fc1d27ff4842f2555d2811e2d93bfdc891\",\"block_hash\":\"0x77fcacf32862b7daab17a2c2f6a406a040ef03a77cc3c0c903477acf59f22745\",\"block_number\":12784642,\"sender\":\"5FsPFVHUxtoix4dJP4E3yMbq1XSmgjtL5sUThQ1VzzxuRLcJ\",\"from\":\"5EPjxa3dZPtsaSLLQzcQdGMMfwkJ22AEEpXkYNdpe7JCf9vm\",\"to\":\"5HabAvuCzNfF9GEQYgWCQVpyxPZnUdEuvpMNyTQ2Hcu5dLtt\",\"value\":\"550000000000\",\"fee\":\"5063772732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":0}],\"transaction_ids\":[\"0xff484bfe287b1e91219492347f73a6fc1d27ff4842f2555d2811e2d93bfdc891\"],\"size\":4,\"extra_data\":\"stateRoot:0x21fea6bb492204144be42041e9220ca376581a31cf335ba17b7020d57c3ff475\"}"
   },
   {
     "name": "batch",
     "block": 12785418,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0xf628abc11cb48cabaa78e3fbfb5bbfb188b244c360c02f7fef7732dfc05f727f\",\"block_number\":12785418,\"block_time\":\"2025-09-15T10:26:30+00:00\",\"parent_hash\":\"0x1de9e5892a93b0522541e78bd84376a601882b2c4d4d8096b887fab846c36cde\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x3ac56ae0894a872c394e11c91434fd72c92f28c2336f1128b4e73c3c21b2c092\",\"block_hash\":\"0xf628abc11cb48cabaa78e3fbfb5bbfb188b244c360c02f7fef7732dfc05f727f\",\"block_number\":12785418,\"sender\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"from\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"to\":\"5H7ejnQmjYAabAzYwc6FESBTpLMbEU7LSQDZswxjkA3WZbAt\",\"value\":\"30000000000\",\"fee\":\"6050972732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":0},{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x3ac56ae0894a872c394e11c91434fd72c92f28c2336f1128b4e73c3c21b2c092\",\"block_hash\":\"0xf628abc11cb48cabaa78e3fbfb5bbfb188b244c360c02f7fef7732dfc05f727f\",\"block_number\":12785418,\"sender\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"from\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"to\":\"5H7ejnQmjYAabAzYwc6FESBTpLMbEU7LSQDZswxjkA3WZbAt\",\"value\":\"30000000000\",\"fee\":\"6050972732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":1},{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x3ac56ae0894a872c394e11c91434fd72c92f28c2336f1128b4e73c3c21b2c092\",\"block_hash\":\"0xf628abc11cb48cabaa78e3fbfb5bbfb188b244c360c02f7fef7732dfc05f727f\",\"block_number\":12785418,\"sender\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"from\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"to\":\"5H7ejnQmjYAabAzYwc6FESBTpLMbEU7LSQDZswxjkA3WZbAt\",\"value\":\"30000000000\",\"fee\":\"6050972732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":2},{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x3ac56ae0894a872c394e11c91434fd72c92f28c2336f1128b4e73c3c21b2c092\",\"block_hash\":\"0xf628abc11cb48cabaa78e3fbfb5bbfb188b244c360c02f7fef7732dfc05f727f\",\"block_number\":12785418,\"sender\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"from\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"to\":\"5H7ejnQmjYAabAzYwc6FESBTpLMbEU7LSQDZswxjkA3WZbAt\",\"value\":\"30000000000\",\"fee\":\"6050972732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":3},{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x3ac56ae0894a872c394e11c91434fd72c92f28c2336f1128b4e73c3c21b2c092\",\"block_hash\":\"0xf628abc11cb48cabaa78e3fbfb5bbfb188b244c360c02f7fef7732dfc05f727f\",\"block_number\":12785418,\"sender\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"from\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"to\":\"5H7ejnQmjYAabAzYwc6FESBTpLMbEU7LSQDZswxjkA3WZbAt\",\"value\":\"30000000000\",\"fee\":\"6050972732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":4}],\"transaction_ids\":[\"0x3ac56ae0894a872c394e11c91434fd72c92f28c2336f1128b4e73c3c21b2c092\"],\"size\":3,\"extra_data\":\"stateRoot:0xa0f1332e2335da7be19ae4c69c8ea0e08be1efb1323ed7347213bb83ea22c0dc\"}"
   },
   {
     "name": "batch",
     "block": 13116706,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0xaa8f841f2a53d1600310437cb4d3392a0e9eea4fda7264e2ee7b611d7bd4a47b\",\"block_number\":13116706,\"block_time\":\"2025-10-28T10:51:54+00:00\",\"parent_hash\":\"0x6ae7f2007bf60e3a4ce45523b882445187adef39cc2a81bb6745c8b4441980ef\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0xe484996638a12d53e16f07fe4eb769b6dd706dd2498a9e548f4d7e84fb9d34a8\",\"block_hash\":\"0xaa8f841f2a53d1600310437cb4d3392a0e9eea4fda7264e2ee7b611d7bd4a47b\",\"block_number\":13116706,\"sender\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"from\":\"5GHHA4H7Y8fj6j91LpfeXkZwBN5G8ozxKbuWwfThj3Jihmgc\",\"to\":\"5DQXQeUDAUWyAaHYxivDVa9aX67DEZC6CCtB2Gv5Ftq5Dvff\",\"value\":\"12000000000\",\"fee\":\"2973772732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":0}],\"transaction_ids\":[\"0xe484996638a12d53e16f07fe4eb769b6dd706dd2498a9e548f4d7e84fb9d34a8\"],\"size\":3,\"extra_data\":\"stateRoot:0xdd22fb60e77fa6e71e31fe81a9b73112bed3ed950003815cf4000003feebc549\"}"
   },
   {
     "name": "普通",
     "block": 12745378,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x3007e4effed1cc309a563d98217e20ab50587727b2be16780e6bf96e51e1b779\",\"block_number\":12745378,\"block_time\":\"2025-09-11T08:09:36+00:00\",\"parent_hash\":\"0xe900c13d96945c8dd9578052b087209869663a7631199a6d0f63771b72028cd1\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0xba35a5f48360670ef34e2f55e5a8ea4d4657c6f7ec096d4506636b19ab6b16ab\",\"block_hash\":\"0x3007e4effed1cc309a563d98217e20ab50587727b2be16780e6bf96e51e1b779\",\"block_number\":12745378,\"sender\":\"5FAwSRPdAqS9efGR91d15CVzgwAaAX9CmCRpa9nRgR7WP726\",\"from\":\"5FAwSRPdAqS9efGR91d15CVzgwAaAX9CmCRpa9nRgR7WP726\",\"to\":\"5EegdqHopiitjgkDZN582VKS1m9EweRSxAVp2aXFHeDqgm4f\",\"value\":\"13000000000\",\"fee\":\"2943772732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":0}],\"transaction_ids\":[\"0xba35a5f48360670ef34e2f55e5a8ea4d4657c6f7ec096d4506636b19ab6b16ab\"],\"size\":3,\"extra_data\":\"stateRoot:0x5f6d3ba023bb8314198fa68b74579372c9ff463425f28d443bb3e3febb06b4d1\"}"
   },
   {
     "name": "普通",
     "block": 12745205,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x4fe325b91fe85de353e15badff16a3dc06037d61fc83ba2d91b8b60abcfa0abc\",\"block_number\":12745205,\"block_time\":\"2025-09-11T07:43:30+00:00\",\"parent_hash\":\"0x3e0aaf5b566a43b264429b5e94e90b5b4b9644a7f177a6971f62904011db5d9b\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0xd050e1f8d570975c73e4d32cef8e0ce9822fc0c7070ea83f6f14cff04b82e0ea\",\"block_hash\":\"0x4fe325b91fe85de353e15badff16a3dc06037d61fc83ba2d91b8b60abcfa0abc\",\"block_number\":12745205,\"sender\":\"5FY3iAmciLoVp3o7ZiAyJUio9UFQEhqimCSPVkyB775QeatF\",\"from\":\"5FY3iAmciLoVp3o7ZiAyJUio9UFQEhqimCSPVkyB775QeatF\",\"to\":\"5FAwSRPdAqS9efGR91d15CVzgwAaAX9CmCRpa9nRgR7WP726\",\"value\":\"5067227268\",\"fee\":\"2943772732\",\"status\":1,\"input_data\":\"{}\",\"type\":\"Transfer\",\"tx_index\":0}],\"transaction_ids\":[\"0xd050e1f8d570975c73e4d32cef8e0ce9822fc0c7070ea83f6f14cff04b82e0ea\"],\"size\":3,\"extra_data\":\"stateRoot:0xb4191237c4fff258e25f3ead6c3dc393ec35fafdb943832621f6960747d80fdd\"}"
   },
   {
     "name": "bond",
     "block": 13970346,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x52fa57f404ba0c5184b533f6108881d316d78eb2af6f9cd0b9366a9dc3c7703e\",\"block_number\":13970346,\"block_time\":\"2026-03-17T09:40:36+00:00\",\"parent_hash\":\"0x91d0ce6ae0a22d7cca848fdd4bf656053e32147f11eaf18c1d428a1f3e2cd672\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x9043209e775f22523229d907415dd54de658196641dccb0aeeb07c9e800e9a29\",\"block_hash\":\"0x52fa57f404ba0c5184b533f6108881d316d78eb2af6f9cd0b9366a9dc3c7703e\",\"block_number\":13970346,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"1000000000000\",\"fee\":\"1483729858\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true,\\\"value\\\":\\\"1000000000000\\\"}\",\"type\":\"Staking.bond\",\"tx_index\":0}],\"transaction_ids\":[\"0x9043209e775f22523229d907415dd54de658196641dccb0aeeb07c9e800e9a29\"],\"size\":3,\"extra_data\":\"stateRoot:0xfbca709811f8b45bda70f690034a654f8eb4f13a25ac295cc27dd3ea205318e5\"}"
   },
   {
     "name": "提名",
     "block": 14010233,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x6878471a2b5615a4171b0bdfb86826a29173889f2e7813acc03c0c657b321d04\",\"block_number\":14010233,\"block_time\":\"2026-03-19T04:18:30+00:00\",\"parent_hash\":\"0x6b3441891f046ad1280de58062306939e95a7290235ffc802bdf8982c211d62c\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0xbe1af47fb1cbee9f0aa8601a04f04e8013c5200bf376e43dc1874500de838dc0\",\"block_hash\":\"0x6878471a2b5615a4171b0bdfb86826a29173889f2e7813acc03c0c657b321d04\",\"block_number\":14010233,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"0\",\"fee\":\"2792818489\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true,\\\"targets\\\":[\\\"5ENXqYmc5m6VLMm5i1mun832xAv2Qm9t3M4PWAFvvyCJLNoR\\\",\\\"5FZoQhgUCmqBxnkHX7jCqThScS2xQWiwiF61msg63CFL3Y8f\\\"]}\",\"type\":\"Staking.nominate\",\"tx_index\":0}],\"transaction_ids\":[\"0xbe1af47fb1cbee9f0aa8601a04f04e8013c5200bf376e43dc1874500de838dc0\"],\"size\":3,\"extra_data\":\"stateRoot:0x2c94810a537178365e564ed76e2b151e5f0ff4fc8e112afcd61dc3b0d0998079\"}"
   },
   {
     "name": "设置受益人",
     "block": 14009796,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0xc63a0af46540e8151c273d091e7c6ec8e9f210916984ba29897df1cdb3e78d91\",\"block_number\":14009796,\"block_time\":\"2026-03-19T03:43:54+00:00\",\"parent_hash\":\"0xe58f763114124631d99459c0c9048f8bd3d94ce421f322a35f69a6aa782a03aa\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x76b70afcc91567e4d1e0182aed46e5ae4cce3e1c2a2164013ab0e3041608d1e1\",\"block_hash\":\"0xc63a0af46540e8151c273d091e7c6ec8e9f210916984ba29897df1cdb3e78d91\",\"block_number\":14009796,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"0\",\"fee\":\"1679368286\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true}\",\"type\":\"Staking.set_payee\",\"tx_index\":0}],\"transaction_ids\":[\"0x76b70afcc91567e4d1e0182aed46e5ae4cce3e1c2a2164013ab0e3041608d1e1\"],\"size\":3,\"extra_data\":\"stateRoot:0x12594cf9be86a833fe8abec5c310a2b7c2f26c7235c60ff274090b95ab6bb2da\"}"
   },
   {
     "name": "unbond",
     "block": 14028519,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x33f1a22b018ac458a5a6e7f282c72fc30ff6d10764619aa6005414397beb63f1\",\"block_number\":14028519,\"block_time\":\"2026-03-20T06:04:42+00:00\",\"parent_hash\":\"0x46a6a106b55fc6a47112616144c3c5e1d216022f396340134bba69bad96b9b53\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x1a535aaccc8d5ed76767fdf3aa3c3a95093bdef221bad0c3a1ad99492408656a\",\"block_hash\":\"0x33f1a22b018ac458a5a6e7f282c72fc30ff6d10764619aa6005414397beb63f1\",\"block_number\":14028519,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"1000000000000\",\"fee\":\"2096802000\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true,\\\"value\\\":\\\"1000000000000\\\"}\",\"type\":\"Staking.unbond\",\"tx_index\":0}],\"transaction_ids\":[\"0x1a535aaccc8d5ed76767fdf3aa3c3a95093bdef221bad0c3a1ad99492408656a\"],\"size\":3,\"extra_data\":\"stateRoot:0x46af7e575112d4e6e7631c2ca2629921d2d56c2f4f323dbab0e35ede61391be5\"}"
   },
   {
     "name": "追加",
     "block": 14009761,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x8e208f4180f27e2b300cd1a7eb36a137159c0b93d05d939aecb70d5937a77156\",\"block_number\":14009761,\"block_time\":\"2026-03-19T03:42:12+00:00\",\"parent_hash\":\"0x80ba47fdecff9bebee05dd62f62c0daa49836a696afd5b580decbafe72948bda\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0xf986fd97eea7b954e9b254c1af3588e16f35c200b256deb53ee6af474b87ec07\",\"block_hash\":\"0x8e208f4180f27e2b300cd1a7eb36a137159c0b93d05d939aecb70d5937a77156\",\"block_number\":14009761,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"0\",\"fee\":\"2338057680\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true}\",\"type\":\"Staking.bond_extra\",\"tx_index\":0}],\"transaction_ids\":[\"0xf986fd97eea7b954e9b254c1af3588e16f35c200b256deb53ee6af474b87ec07\"],\"size\":4,\"extra_data\":\"stateRoot:0xf6588eebabc28755c42e5f533e99fd81b04a91ae278afb1dc8daef0b60105308\"}"
   },
   {
     "name": "收益提取",
     "block": 14026118,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x2307be35dbb278a8a0d3e54cc5a813ae7e99d67c4cefb1b4ed79e79866766318\",\"block_number\":14026118,\"block_time\":\"2026-03-20T02:32:18+00:00\",\"parent_hash\":\"0x925561a1f516390120d94b506b31f5bf00bdc92b0e66a4c771eb76e819269818\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x812013a2c3ef3f8c8b097b24acc73fe832642b5738745a6f587e06e182932cb4\",\"block_hash\":\"0x2307be35dbb278a8a0d3e54cc5a813ae7e99d67c4cefb1b4ed79e79866766318\",\"block_number\":14026118,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"0\",\"fee\":\"4578733185\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true}\",\"type\":\"Staking.payout_stakers\",\"tx_index\":0}],\"transaction_ids\":[\"0x812013a2c3ef3f8c8b097b24acc73fe832642b5738745a6f587e06e182932cb4\"],\"size\":3,\"extra_data\":\"stateRoot:0x52fdd6f6b4de5729585fa63067965256292764c09ad9ba52eec231e55e09ba7f\"}"
   },
   {
     "name": "本金提取",
     "block": 14065263,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0xaa85e1ffe88000ec9ae18b657a0402029e68c28c714807fafad0648e078e437a\",\"block_number\":14065263,\"block_time\":\"2026-03-23T03:57:36+00:00\",\"parent_hash\":\"0x5a58cd21fb4b6d1b221d9672b9e84e5d64cfa9eb53a344769d4ae34ec0f26071\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x01bd60d1ee60e8ba792d7a7e3237798c1992e1c4673ec4a5e8eea78631f023e9\",\"block_hash\":\"0xaa85e1ffe88000ec9ae18b657a0402029e68c28c714807fafad0648e078e437a\",\"block_number\":14065263,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"0\",\"fee\":\"1389368286\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true,\\\"withdraw\\\":[{\\\"amount\\\":\\\"1000000000000\\\",\\\"stash\\\":\\\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\\\"}]}\",\"type\":\"Staking.withdraw_unbonded\",\"tx_index\":0}],\"transaction_ids\":[\"0x01bd60d1ee60e8ba792d7a7e3237798c1992e1c4673ec4a5e8eea78631f023e9\"],\"size\":3,\"extra_data\":\"stateRoot:0x7541bbabd06c5f191120e3574359883256c5c839ba9b108f68910044e32288ad\"}"
   },
   {
     "name": "本金提取",
     "block": 14373017,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x20a28eb847db7ed466475bc0a14e3b389afb62655144e254d572ce301be35b8e\",\"block_number\":14373017,\"block_time\":\"2026-04-08T01:49:54+00:00\",\"parent_hash\":\"0x7bd46702c9a83d3c5bd46dc2bf55127a39cb2e0959af387e37457d84605f3995\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x42d0bdc956c6588d4f0c7d8e990899e786002f91083dac82fb0975bc9bb45fdc\",\"block_hash\":\"0x20a28eb847db7ed466475bc0a14e3b389afb62655144e254d572ce301be35b8e\",\"block_number\":14373017,\"sender\":\"5ELAdp4yDavbxXRba9gL5o2c4kBo5nH71Vbdy67damQsvFwB\",\"from\":\"5ELAdp4yDavbxXRba9gL5o2c4kBo5nH71Vbdy67damQsvFwB\",\"to\":\"5ELAdp4yDavbxXRba9gL5o2c4kBo5nH71Vbdy67damQsvFwB\",\"value\":\"0\",\"fee\":\"2440295360\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true,\\\"withdraw\\\":[{\\\"amount\\\":\\\"256089011656712\\\",\\\"stash\\\":\\\"5ELAdp4yDavbxXRba9gL5o2c4kBo5nH71Vbdy67damQsvFwB\\\"}]}\",\"type\":\"Staking.withdraw_unbonded\",\"tx_index\":0}],\"transaction_ids\":[\"0x42d0bdc956c6588d4f0c7d8e990899e786002f91083dac82fb0975bc9bb45fdc\"],\"size\":3,\"extra_data\":\"stateRoot:0x5adb534005fac0cb94da7c02afecf19aa80bc6c63c4533702793d570f85ea498\"}"
   },
   {
     "name": "batch",
     "block": 14067312,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x2d3e6ae3ea8bc011d21d9e08c40e2c5898e3bc2122c19b648d57874521a6c84b\",\"block_number\":14067312,\"block_time\":\"2026-03-23T08:33:06+00:00\",\"parent_hash\":\"0x71042487545c7f363e074c04b141082712ad4f74bd876e39ef3bbf66d2032492\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0xf9dfc66631733f4f0e71ce0bf8535acab5582d5f8c5a78938167b44d316db69d\",\"block_hash\":\"0x2d3e6ae3ea8bc011d21d9e08c40e2c5898e3bc2122c19b648d57874521a6c84b\",\"block_number\":14067312,\"sender\":\"5Cg17aoZkwSSfiE7DFJAb9YDfRVsDExgLMHGJBy8yTECv4Xd\",\"from\":\"5Cg17aoZkwSSfiE7DFJAb9YDfRVsDExgLMHGJBy8yTECv4Xd\",\"to\":\"5Cg17aoZkwSSfiE7DFJAb9YDfRVsDExgLMHGJBy8yTECv4Xd\",\"value\":\"0\",\"fee\":\"1854094848\",\"status\":1,\"input_data\":\"{}\",\"type\":\"TokenTransfer\",\"tx_index\":0},{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x17b9f89b7b00c4eca78164b575646dec1153030054f74724fd0db19e32954d19\",\"block_hash\":\"0x2d3e6ae3ea8bc011d21d9e08c40e2c5898e3bc2122c19b648d57874521a6c84b\",\"block_number\":14067312,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"0\",\"fee\":\"3967943957\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true}\",\"type\":\"Staking.bond_extra\",\"tx_index\":0},{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x17b9f89b7b00c4eca78164b575646dec1153030054f74724fd0db19e32954d19\",\"block_hash\":\"0x2d3e6ae3ea8bc011d21d9e08c40e2c5898e3bc2122c19b648d57874521a6c84b\",\"block_number\":14067312,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"0\",\"fee\":\"3967943957\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true,\\\"targets\\\":[\\\"5FUJHYEzKpVJfNbtXmR9HFqmcSEz6ak7ZUhBECz7GpsFkSYR\\\",\\\"5FZoQhgUCmqBxnkHX7jCqThScS2xQWiwiF61msg63CFL3Y8f\\\"]}\",\"type\":\"Staking.nominate\",\"tx_index\":1}],\"transaction_ids\":[\"0xf9dfc66631733f4f0e71ce0bf8535acab5582d5f8c5a78938167b44d316db69d\",\"0x17b9f89b7b00c4eca78164b575646dec1153030054f74724fd0db19e32954d19\"],\"size\":5,\"extra_data\":\"stateRoot:0x1109e03ce3bbddbe370f266c01e98b833480933f7d4b21aa98fd692c5bc6c72c\"}"
   },
   {
     "name": "batch",
     "block": 14068145,
     "ok": true,
-    "result": "{}"
+    "result": "{\"chain_name\":\"Polkadot\",\"block_hash\":\"0x221c6ab4e1cdb16964d83beb0636acfeaf50b18338335e81970f1ec822bd9f8e\",\"block_number\":14068145,\"block_time\":\"2026-03-23T10:32:18+00:00\",\"parent_hash\":\"0xf995a4bb1de08566f4c25b5486bc4067ba1037aae188004017ac45f81616d443\",\"status\":1,\"transactions\":[{\"chain_name\":\"Polkadot\",\"tx_hash\":\"0x0817cd67b7d7194cf1978239306c907f9cfc4a8c99097bd8323c344e921fa0dd\",\"block_hash\":\"0x221c6ab4e1cdb16964d83beb0636acfeaf50b18338335e81970f1ec822bd9f8e\",\"block_number\":14068145,\"sender\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"from\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"to\":\"5GfB4sLnnEKZBKdxX7KvmijiTVmiswTBp4NjyzB3CHVG9YdP\",\"value\":\"4500000000000\",\"fee\":\"2634921547\",\"status\":1,\"input_data\":\"{\\\"skip\\\":true,\\\"value\\\":\\\"4500000000000\\\"}\",\"type\":\"Staking.unbond\",\"tx_index\":0}],\"transaction_ids\":[\"0x0817cd67b7d7194cf1978239306c907f9cfc4a8c99097bd8323c344e921fa0dd\"],\"size\":3,\"extra_data\":\"stateRoot:0x1031f8cf65d1ce6cb67062da9eb3a6bbf8218b1898a1324fb12af71da0f4c93e\"}"
   }
 ]

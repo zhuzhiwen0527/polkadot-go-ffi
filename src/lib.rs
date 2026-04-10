@@ -6,7 +6,10 @@ use dashmap::DashMap;
 use once_cell::sync::Lazy;
 // 0.50 imports
 use subxt::{OnlineClient, PolkadotConfig};
+use subxt::config::RpcConfigFor;
 use subxt::ext::scale_value::{Value, ValueDef};
+use subxt::rpcs::RpcClient;
+use subxt::rpcs::methods::legacy::LegacyRpcMethods;
 use tokio::runtime::Runtime;
 use serde::Serialize;
 use chrono::{TimeZone, Utc};
@@ -19,6 +22,40 @@ mod parse;
 static RUNTIME: Lazy<Runtime> = Lazy::new(|| Runtime::new().expect("Failed to create Tokio runtime"));
 static CLIENTS: Lazy<DashMap<String, Arc<OnlineClient<PolkadotConfig>>>> = Lazy::new(DashMap::new);
 static SS58_PREFIXES: Lazy<DashMap<String, u16>> = Lazy::new(DashMap::new);
+
+fn ss58_prefix_by_url_fallback(url: &str) -> u16 {
+    let u = url.to_ascii_lowercase();
+    if u.contains("westend") {
+        42
+    } else if u.contains("kusama") {
+        2
+    } else if u.contains("polkadot") {
+        0
+    } else {
+        42
+    }
+}
+
+fn read_ss58_prefix_from_properties(props: &serde_json::Map<String, serde_json::Value>) -> Option<u16> {
+    props
+        .get("ss58Format")
+        .and_then(|v| v.as_u64())
+        .or_else(|| props.get("chainSS58").and_then(|v| v.as_u64()))
+        .map(|v| v as u16)
+}
+
+async fn fetch_ss58_prefix(url: &str) -> u16 {
+    let rpc_client = match RpcClient::from_url(url).await {
+        Ok(c) => c,
+        Err(_) => return ss58_prefix_by_url_fallback(url),
+    };
+    let methods = LegacyRpcMethods::<RpcConfigFor<PolkadotConfig>>::new(rpc_client);
+    match methods.system_properties().await {
+        Ok(props) => read_ss58_prefix_from_properties(&props)
+            .unwrap_or_else(|| ss58_prefix_by_url_fallback(url)),
+        Err(_) => ss58_prefix_by_url_fallback(url),
+    }
+}
 
 #[derive(Serialize)]
 struct GoBlock {
@@ -63,6 +100,10 @@ async fn get_client(url: &str) -> Result<Arc<OnlineClient<PolkadotConfig>>, Stri
 
     if let Some(client) = cached_client {
         if client.at_current_block().await.is_ok() {
+            if !SS58_PREFIXES.contains_key(url) {
+                let prefix = fetch_ss58_prefix(url).await;
+                SS58_PREFIXES.insert(url.to_string(), prefix);
+            }
             return Ok(client);
         }
         CLIENTS.remove(url);
@@ -74,6 +115,8 @@ async fn get_client(url: &str) -> Result<Arc<OnlineClient<PolkadotConfig>>, Stri
 
     let client_arc = Arc::new(client);
     CLIENTS.insert(url.to_string(), client_arc.clone());
+    let prefix = fetch_ss58_prefix(url).await;
+    SS58_PREFIXES.insert(url.to_string(), prefix);
     Ok(client_arc)
 }
 
@@ -176,8 +219,8 @@ fn sender_ss58(address_bytes: Option<&[u8]>, url: &str) -> String {
                     block_hash: format!("0x{}", hex::encode(block_hash)),
                     block_number,
                     sender: sender.clone(),
-                    from: sender,
-                    to: "".into(),
+                    from: sender.clone(),
+                    to: sender.clone(),
                     value: "0".into(),
                     fee,
                     status,
